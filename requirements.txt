@@ -1,0 +1,25 @@
+Project Requirements
+
+Hardware Description Language:
+
+* Verilog HDL
+
+Simulation & Verification:
+
+* Icarus Verilog 11.0 or later
+* GTKWave 3.3 or later
+
+Optional FPGA Development Tools:
+
+* Xilinx Vivado 2020.2+
+* ModelSim Intel Edition
+
+Operating System:
+
+* Windows 10/11
+* Linux (Ubuntu 20.04+)
+
+System Requirements:
+
+* 4 GB RAM minimum
+* 1 GB free disk space

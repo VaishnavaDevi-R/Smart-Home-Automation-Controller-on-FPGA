@@ -1,0 +1,6 @@
+TC001 Reset Verification         PASS
+TC002 Auto Light Control         PASS
+TC003 Auto Fan Control           PASS
+TC004 Security Alarm             PASS
+TC005 Scene Controller           PASS
+TC006 Energy Saving Mode         PASS

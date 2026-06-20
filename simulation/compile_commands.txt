@@ -1,0 +1,11 @@
+# Compile
+
+iverilog -o smart_home_sim rtl*.v tb\smart_home_tb.v
+
+# Run
+
+vvp smart_home_sim
+
+# Open Waveform
+
+gtkwave smart_home.vcd

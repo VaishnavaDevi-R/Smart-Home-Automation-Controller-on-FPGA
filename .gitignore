@@ -1,0 +1,59 @@
+# ==========================================
+# Smart Home Automation FPGA - .gitignore
+# ==========================================
+
+# Simulation Generated Files
+*.vcd
+*.vvp
+*.out
+*.log
+
+# Icarus Verilog Executables
+smart_home_sim
+*.exe
+
+# GTKWave Files
+*.gtkw
+
+# Synthesis Reports (Generated)
+*.rpt
+*.jou
+*.str
+*.pb
+
+# Vivado Generated Files
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.srcs/
+.xpr.user
+*.runs/
+
+# ModelSim Generated Files
+transcript
+vsim.wlf
+work/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python Cache (if used for helper scripts)
+__pycache__/
+*.pyc
+
+# Generated Bitstreams (Optional)
+*.bit
+*.bin
+
+# Backup Files
+*~
